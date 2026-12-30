@@ -1,0 +1,9 @@
+{
+  "name": "zenfrix-rest-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZENFRIX REST API by Kaizen and Febzz",
+  "engines": {
+    "node": ">=18"
+  }
+}
